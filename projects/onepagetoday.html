@@ -3,96 +3,132 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>One Page Today - Yujin Hong</title>
-    <meta name="description" content="아무것도 쓰지 않아도, 스마트폰 사용 흔적만으로 하루가 한 페이지 일기로 남습니다.">
-    <meta property="og:title" content="One Page Today - Yujin Hong">
-    <meta property="og:description" content="아무것도 쓰지 않아도, 스마트폰 사용 흔적만으로 하루가 한 페이지 일기로 남습니다.">
-    <meta property="og:type" content="article">
+    <title>One Page Today: AI 일기 | 사진과 장소로 쓰는 하루</title>
+    <meta name="description" content="사진 한 장이나 들른 곳으로 오늘의 일기 초안을 만들어 보세요. 로그인과 기기 권한 없이 직접 한 줄을 써도 돼요. Android용 AI 사진 일기 앱 One Page Today.">
+    <link rel="canonical" href="https://dbwls99706.github.io/projects/onepagetoday.html">
+    <meta property="og:title" content="One Page Today: AI 일기">
+    <meta property="og:description" content="사진 한 장에서 시작하는 일기. AI가 써 준 초안을 내 말투로 다듬고, 달력에서 다시 읽어 보세요.">
+    <meta property="og:type" content="website">
     <meta property="og:url" content="https://dbwls99706.github.io/projects/onepagetoday.html">
     <meta property="og:locale" content="ko_KR">
-    <meta property="og:image" content="https://dbwls99706.github.io/og-image.jpg">
+    <meta property="og:image" content="https://dbwls99706.github.io/assets/onepagetoday-share.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="LiDAR로 공장 지도를 만드는 사족보행 로봇과 Yujin Hong, Robotics Software Engineer">
-    <meta property="og:site_name" content="Yujin Hong">
+    <meta property="og:image:alt" content="창가에 놓인 책과 커피, 사진 한 장에서 시작하는 AI 일기 One Page Today">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:image" content="https://dbwls99706.github.io/og-image.jpg">
-    <link rel="icon" href="/favicon.ico" sizes="48x48">
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <link rel="manifest" href="/site.webmanifest">
-    <meta name="theme-color" content="#0b0d10">
-    <style>@view-transition { navigation: auto; } @media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }</style>
+    <meta name="twitter:image" content="https://dbwls99706.github.io/assets/onepagetoday-share.png">
+    <link rel="icon" type="image/png" href="../One%20Page%20Today.png">
+    <meta name="theme-color" content="#100e0c">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "One Page Today: AI 일기",
+        "url": "https://dbwls99706.github.io/projects/onepagetoday.html",
+        "image": "https://dbwls99706.github.io/One%20Page%20Today.png",
+        "inLanguage": "ko",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "Android",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=com.onepagetoday.app",
+        "offers": { "@type": "Offer", "price": 0, "priceCurrency": "KRW" }
+    }
+    </script>
     <script src="../js/boot.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&amp;family=IBM+Plex+Sans+KR:wght@400;500;600;700&amp;display=swap">
     <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/onepagetoday.css">
+    <script src="../js/main.js" defer></script>
 </head>
 <body>
     <a href="#main" class="skip-link">본문으로 건너뛰기</a>
-    <div class="progress-bar" aria-hidden="true"></div>
-
-    <header class="site-header">
-        <div class="header-inner">
-            <a href="/" class="site-title" aria-label="Yujin Hong"><span class="title-full">Yujin Hong</span><span class="title-short" aria-hidden="true">YH</span></a>
-            <nav class="site-nav" aria-label="메인 네비게이션">
-                <a href="/">Projects</a>
-                <div class="nav-social">
-                    <a href="https://github.com/dbwls99706" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12z"/></svg></a>
-                    <a href="https://www.notion.so/17205257c9fd8076b76fd9ea329d4dac" target="_blank" rel="noopener noreferrer" aria-label="Notion"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M4.459 4.208c.746.606 1.026.56 2.428.466l13.215-.793c.28 0 .047-.28-.046-.326L17.86 1.968c-.42-.326-.98-.7-2.055-.607L2.84 2.298c-.466.046-.56.28-.374.466zm.793 3.08v13.904c0 .747.373 1.027 1.214.98l14.523-.84c.84-.046.933-.56.933-1.167V6.354c0-.606-.233-.933-.746-.886l-15.177.84c-.56.047-.747.327-.747.98zm14.337.745c.093.42 0 .84-.42.888l-.7.14v10.264c-.608.327-1.168.514-1.635.514-.746 0-.933-.234-1.494-.933l-4.577-7.186v6.952l1.447.327s0 .84-1.168.84l-3.222.186c-.093-.186 0-.653.327-.746l.84-.233V8.755L7.83 8.662c-.094-.42.14-1.026.793-1.073l3.456-.233 4.764 7.279v-6.44l-1.215-.14c-.093-.514.28-.886.747-.933zM1.936 1.035L15.13.088c1.635-.14 2.055-.047 3.082.7l4.249 2.986c.7.513.933.653.933 1.213v16.378c0 1.026-.373 1.634-1.68 1.726l-15.458.934c-.98.046-1.448-.094-1.962-.747l-3.129-4.06c-.56-.747-.793-1.306-.793-1.96V2.667c0-.839.374-1.54 1.354-1.632z"/></svg></a>
-                    <a href="https://www.linkedin.com/in/dbwls/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
-                    <a href="https://velog.io/@dbwls" target="_blank" rel="noopener noreferrer" aria-label="Velog"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M3 0C1.338 0 0 1.338 0 3v18c0 1.662 1.338 3 3 3h18c1.662 0 3-1.338 3-3V3c0-1.662-1.338-3-3-3H3zm6.883 6.25c.63 0 1.005.3 1.125.9l1.463 8.303c.465-.615 .846-1.133 1.146-1.553.465-.66.893-1.418 1.283-2.273.405-.855.608-1.62.608-2.295 0-.405-.113-.727-.338-.967-.21-.255-.608-.577-1.193-.967.6-.36 1.05-.72 1.35-1.08.315-.375.473-.848.473-1.418 0-.24-.06-.52-.18-.84l2.633-1.05c.18.42.27.84.27 1.26 0 1.005-.36 2.025-1.08 3.06-.72 1.02-1.665 2.175-2.835 3.465-.555.6-1.17 1.378-1.845 2.333-.66.945-1.08 1.71-1.26 2.295H8.55l-1.5-8.4c-.09-.585-.18-.96-.27-1.125-.075-.18-.263-.33-.563-.45L5.1 5.675l.225-1.5c1.26.075 2.153.113 2.678.113.63 0 1.245-.038 1.845-.113z"/></svg></a>
-                    <a href="mailto:yujinhong3@gmail.com" aria-label="Email"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></a>
-                </div>
-                <button class="theme-toggle" type="button" aria-label="테마 전환">
+    <header class="masthead wrap">
+        <div class="wordmark"><img src="../One%20Page%20Today.png" width="44" height="44" alt="">One Page Today</div>
+        <nav aria-label="소개 페이지">
+            <a href="#guide">사용 방법</a>
+            <a href="#faq">자주 묻는 질문</a>
+            <button class="theme-toggle" type="button" aria-label="테마 전환">
                     <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
                     <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
                 </button>
-            </nav>
-        </div>
+        </nav>
     </header>
-    <main id="main" class="container">
-        <a href="/" class="back-link"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg>Projects</a>
-        <section class="project-hero">
-            <h1>One Page Today</h1>
-            <p class="desc">아무것도 쓰지 않아도, 스마트폰 사용 흔적만으로 하루가 한 페이지 일기로 남습니다.</p>
-            <div class="links">
-                <a class="btn btn-icon" href="https://play.google.com/store/apps/details?id=com.onepagetoday.app" target="_blank" rel="noopener noreferrer" aria-label="Google Play"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.199l2.807 1.626a1 1 0 0 1 0 1.732l-2.807 1.626L15.206 12l2.492-2.492zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/></svg></a>
+    <main id="main" class="wrap">
+        <section class="opening" aria-labelledby="headline">
+            <div class="invitation">
+                <h1 id="headline">사진 한 장에서<br>시작하는 <span>AI 일기</span></h1>
+                <p>오늘 찍은 사진이나 들른 곳을 바탕으로<br class="wide"> AI가 일기 초안을 써 줘요. 마음에 남은 장면은<br class="wide"> 내 말로 한 줄 더 적어 보세요.</p>
+                <div class="actions">
+                    <a class="install" href="https://play.google.com/store/apps/details?id=com.onepagetoday.app&amp;utm_source=github_pages&amp;utm_campaign=first_diary&amp;referrer=utm_source%3Dgithub_pages%26utm_medium%3Dreferral%26utm_campaign%3Dfirst_diary%26utm_content%3Dhero"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.199l2.807 1.626a1 1 0 0 1 0 1.732l-2.807 1.626L15.206 12l2.492-2.492zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/></svg> Google Play에서 설치</a>
+                    <button type="button" class="qr-open" popovertarget="qr">
+                        <svg aria-hidden="true" width="21" height="21" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 2h6v6H2zM12 2h6v6h-6zM2 12h6v6H2zm9 0h3v3h-3zm6-1v3m-6 3v2m4-2h4"/></svg>
+                        QR 코드
+                    </button>
+                    <div id="qr" popover>
+                        <p>휴대폰 카메라로 비춰 보세요</p>
+                        <img src="../assets/onepagetoday-qr.png" width="260" height="260" alt="One Page Today Google Play 설치 QR 코드">
+                        <button type="button" popovertarget="qr" popovertargetaction="hide">닫기</button>
+                    </div>
+                </div>
+                <p class="terms">Android · 무료 설치 · 광고 및 인앱 구매 포함</p>
+            </div>
+            <figure class="scene">
+                <img src="../assets/onepagetoday-day.jpg" width="1254" height="1254" fetchpriority="high" alt="노을이 비치는 창가에 책과 커피 한 잔이 놓인 그림">
+                <figcaption>
+                    <span>일기 예시 <i></i> 오후 5시</span>
+                    <p>창밖으로 강이 보였다. 책을 덮고 보니<br class="wide"> 커피는 벌써 다 식어 있었다.</p>
+                </figcaption>
+            </figure>
+        </section>
+        <section class="guide" id="guide" aria-labelledby="steps">
+            <div>
+                <h2 id="steps">첫 페이지는 한 줄부터</h2>
+                <ol>
+                    <li>
+                        <h3>그냥 쓰고 싶은 날</h3>
+                        <p>개인정보 안내를 확인한 뒤 ‘오늘’에서 ‘직접 쓰기’를 누르세요. 로그인이나 사진·위치 권한 없이 한 줄만 적고 저장해도 돼요.</p>
+                    </li>
+                    <li>
+                        <h3>첫 문장이 떠오르지 않는 날</h3>
+                        <p>사진이나 장소 중 하나를 연결하고 Google 계정으로 로그인해 보세요. AI가 쓴 초안에서 바꾸고 싶은 문단만 골라 다시 쓸 수 있어요.</p>
+                    </li>
+                    <li>
+                        <h3>지난 하루가 궁금한 날</h3>
+                        <p>‘기록’ 탭에서 날짜를 눌러 보세요. 그날 남긴 글과 사진을 다시 볼 수 있어요.</p>
+                    </li>
+                </ol>
+            </div>
+            <figure class="phone">
+                <img src="../assets/onepagetoday-android.png" width="1080" height="2340" loading="lazy" alt="오늘 탭에서 책과 커피 그림으로 만든 일기 초안과 사진을 함께 보는 Android 앱 화면">
+                <figcaption>실제 앱 화면 · 예시 자료로 만든 일기</figcaption>
+            </figure>
+        </section>
+        <section class="questions" id="faq" aria-labelledby="answers">
+            <h2 id="answers">자주 묻는 질문</h2>
+            <div>
+                <details>
+                    <summary>무료로 어디까지 쓸 수 있나요?</summary>
+                    <p>직접 쓰기와 지난 일기 읽기는 무료예요. 무료 플랜에서는 AI로 하루 한 번 일기를 만들 수 있어요. 추가 생성과 일부 기능에는 이용 한도가 있고, 앱에서 광고 시청과 유료 상품을 선택할 수 있어요.</p>
+                </details>
+                <details>
+                    <summary>사진이나 위치를 꼭 연결해야 하나요?</summary>
+                    <p>둘 다 건너뛰고 직접 쓸 수 있어요. AI로 초안을 만들 때는 자료를 하나만 연결해도 돼요. 사진 연결은 Android 13부터 지원해요. 연결은 앱 설정에서 변경할 수 있어요.</p>
+                </details>
+                <details>
+                    <summary>AI를 쓰면 어떤 자료가 전송되나요?</summary>
+                    <p>기능에 따라 필요한 기록 요약, 축소한 사진, 수정할 글 또는 그림으로 만들 장면을 OpenAI로 보내요. 자세한 내용은 <a href="https://sites.google.com/view/onepagetoday/개인정보처리방침">앱 개인정보처리방침</a>에서 확인하세요.</p>
+                </details>
             </div>
         </section>
-
-        <section class="section">
-            <h2>소개</h2>
-            <p>One Page Today는 사용자가 직접 글을 쓰지 않아도 스마트폰 사용 패턴을 분석하여 자동으로 하루를 기록해주는 Android 앱입니다. 메시지 빈도, 사진 촬영 시점, 이동 패턴, 앱 사용 흐름 등 이미 남긴 흔적이 하루를 말해줍니다.</p>
-        </section>
-
-        <section class="section">
-            <h2>주요 기능</h2>
-            <ul>
-                <li>쓰지 않아도 되는 일기 — 메시지 빈도, 사진 촬영 시점, 이동 패턴, 앱 사용 흐름으로 하루를 자동 기록</li>
-                <li>담백한 한 페이지 — 감정을 해석하지 않고 시간, 변화, 리듬만을 담백하게 정리</li>
-                <li>위로하지 않고, 조언하지 않음 — 공유를 전제로 하지 않는, 오직 나만을 위한 조용한 기록</li>
-                <li>하루의 끝, 최소한의 뿌듯함 — 오늘을 그냥 흘려보내지 않았다는 감각</li>
-            </ul>
-        </section>
-
-        <section class="section">
-            <h2>기술 스택</h2>
-            <table class="tech-table">
-                <tr><td>플랫폼</td><td>Android</td></tr>
-                <tr><td>배포</td><td>Google Play Store</td></tr>
-            </table>
+        <section class="closing" aria-labelledby="try">
+            <h2 id="try">오늘은 어떤 장면이 남았나요?</h2>
+            <a class="install" href="https://play.google.com/store/apps/details?id=com.onepagetoday.app&amp;utm_source=github_pages&amp;utm_campaign=first_diary&amp;referrer=utm_source%3Dgithub_pages%26utm_medium%3Dreferral%26utm_campaign%3Dfirst_diary%26utm_content%3Dfooter"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.199l2.807 1.626a1 1 0 0 1 0 1.732l-2.807 1.626L15.206 12l2.492-2.492zM5.864 2.658L16.8 8.99l-2.302 2.302-8.634-8.634z"/></svg> Google Play에서 설치</a>
         </section>
     </main>
-    <footer class="site-footer">
-        <p><a href="../privacy-policy.html">개인정보처리방침</a> &middot; &copy; 2026 Yujin Hong</p>
+    <footer class="colophon wrap">
+        <a href="/#apps">Yujin Hong · 다른 프로젝트</a>
+        <a href="https://sites.google.com/view/onepagetoday/개인정보처리방침">앱 개인정보처리방침</a>
     </footer>
-
-    <script src="../vendor/gsap.min.js" defer></script>
-    <script src="../vendor/ScrollTrigger.min.js" defer></script>
-    <script src="../vendor/SplitText.min.js" defer></script>
-    <script src="../js/main.js" defer></script>
-    <script src="../js/motion.js" defer></script>
 </body>
 </html>
